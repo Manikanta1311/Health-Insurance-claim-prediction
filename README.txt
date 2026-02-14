@@ -1,0 +1,1 @@
+Add dataset as data/insurance.csv then run: python src/train.py -> python app.py

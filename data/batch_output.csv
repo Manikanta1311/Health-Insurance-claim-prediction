@@ -1,0 +1,6 @@
+age,sex,bmi,children,smoker,region,prediction
+55,male,35.2,3,yes,southeast,Claim
+60,female,38.1,4,yes,southeast,Claim
+48,male,36.5,2,yes,southwest,Claim
+50,female,34.9,3,yes,northwest,Claim
+58,male,37.3,4,yes,southeast,Claim

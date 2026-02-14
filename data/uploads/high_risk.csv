@@ -1,0 +1,6 @@
+age,sex,bmi,children,smoker,region
+55,male,35.2,3,yes,southeast
+60,female,38.1,4,yes,southeast
+48,male,36.5,2,yes,southwest
+50,female,34.9,3,yes,northwest
+58,male,37.3,4,yes,southeast
